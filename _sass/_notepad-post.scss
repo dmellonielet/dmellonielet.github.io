@@ -132,8 +132,17 @@ body.js-loaded .notepad-post__cover {
     line-height: 1.25;
   }
 
-  h1 { font-size: 2.2rem; font-style: italic; }
-  h2 { font-size: 1.9rem; font-style: italic; }
+  h1 {
+    font-size: 2.4rem;
+    font-style: italic;
+    margin-top: 3rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--notepad-red-margin);
+  }
+  h2 {
+    font-size: 1.75rem;
+    font-style: normal;
+  }
   h3 { font-size: 1.6rem; }
   h4 { font-size: 1.3rem; }
 
